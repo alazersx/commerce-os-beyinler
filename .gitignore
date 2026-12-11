@@ -1,0 +1,29 @@
+# Gizli bilgiler: asla sürüm kontrolüne girmez
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+secret/
+*secret*
+*token*
+*anahtar*
+*credentials*
+id_rsa*
+
+# Kişisel / müşteri verisi
+musteri*/
+siparis*/
+*.csv
+veri/
+
+# Sistem ve editör dosyaları
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+node_modules/
+.obsidian/

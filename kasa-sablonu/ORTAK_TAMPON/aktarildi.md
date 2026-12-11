@@ -1,0 +1,1 @@
+# Aktarılan kayıtlar
